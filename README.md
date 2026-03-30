@@ -34,7 +34,7 @@ This dashboard shifts the analytical focus from descriptive (what happened) to p
 * **Trend Analysis:** Identifies growth trajectories across specific product categories and regional markets.
 * **Strategic Planning:** Equips stakeholders and leadership with forward-looking insights necessary for inventory management, resource allocation, and target setting.
 
-![Predictive Dashboard](./Dashboard_predictive.png)
+![Predictive Dashboard](Dashboard/Dashboard_predictive.png)
 ---
 
 ## 📋 Requirements & Setup
