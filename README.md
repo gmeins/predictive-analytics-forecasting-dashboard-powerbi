@@ -35,7 +35,6 @@ This dashboard shifts the analytical focus from descriptive (what happened) to p
 * **Strategic Planning:** Equips stakeholders and leadership with forward-looking insights necessary for inventory management, resource allocation, and target setting.
 
 ![Predictive Dashboard](./Dashboard_predictive.png)
-
 ---
 
 ## 📋 Requirements & Setup
