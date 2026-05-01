@@ -1,8 +1,8 @@
-# Predictive Analytics & Forecasting Dashboard 📊🔮
+# Predictive Analytics & Forecasting Dashboard 
 
 This project is the third installment in a series of advanced Business Intelligence solutions developed in **Power BI**. Moving beyond historical reporting, this assignment focuses on **predictive analytics and forecasting**, leveraging historical transactional data to project future trends, anticipate seasonality, and support proactive business decision-making.
 
-## 👤 Author & Group Information
+##  Author & Group Information
 * **Name:** German Eduardo Meins Aguila
 * **Student ID:** NF1028738
 * **Group:** 5
@@ -10,7 +10,7 @@ This project is the third installment in a series of advanced Business Intellige
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ### Power BI & Visuals
 * **`Group5_Assn3.pbix`**: The master Power BI Desktop file containing the complete data model, advanced time-series DAX measures, forecasting parameters, and the predictive report.
@@ -26,7 +26,7 @@ The underlying architecture relies on a highly optimized **Star Schema**, which 
 
 ---
 
-## 🚀 Key Dashboards & Features
+##  Key Dashboards & Features
 
 ### 1. Predictive Analytics Dashboard
 This dashboard shifts the analytical focus from descriptive (what happened) to predictive (what is likely to happen).
@@ -37,7 +37,7 @@ This dashboard shifts the analytical focus from descriptive (what happened) to p
 ![Predictive Dashboard](Dashboard/Dashboard_predictive.png)
 ---
 
-## 📋 Requirements & Setup
+##  Requirements & Setup
 
 To explore the predictive models and interactive features:
 
